@@ -41,5 +41,6 @@
   "forceOfflineSongsSanityCheck": false,
   "timelinePollingIntervalSecs": 60,
   "forceRadioMenuVisibility": true,
+  "stationTapOpensDetails": false,
   "timelinePageSize": 50
 }
