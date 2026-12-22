@@ -39,5 +39,7 @@
   "enableExternalDirDownloads": true,
   "performOfflineSongsSanityCheck": true,
   "forceOfflineSongsSanityCheck": false,
-  "timelinePollingIntervalSecs": 60
+  "timelinePollingIntervalSecs": 60,
+  "forceRadioMenuVisibility": true,
+  "timelinePageSize": 50
 }
