@@ -38,5 +38,6 @@
   "featureString": "android.hardware.type.automotive",
   "enableExternalDirDownloads": true,
   "performOfflineSongsSanityCheck": true,
-  "forceOfflineSongsSanityCheck": false
+  "forceOfflineSongsSanityCheck": false,
+  "timelinePollingIntervalSecs": 60
 }
