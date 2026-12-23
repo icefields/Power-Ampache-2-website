@@ -1,5 +1,5 @@
 {
-  "version": 11,
+  "version": 12,
   "clearLocalDataOnLogout": true,
   "dogmazicDemoUser": "",
   "dogmazicDemoToken": "ac0cf8b78c2af2780ab401162240499e",
@@ -42,5 +42,7 @@
   "timelinePollingIntervalSecs": 60,
   "forceRadioMenuVisibility": true,
   "stationTapOpensDetails": false,
-  "timelinePageSize": 50
+  "timelinePageSize": 50,
+  "showSettingsSyncDownloadsButton": true,
+  "showSettingsSyncLibraryButton": true
 }
